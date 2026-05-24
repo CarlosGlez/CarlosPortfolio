@@ -107,7 +107,7 @@ export const content = {
       subtitle:
         "I'm actively looking for opportunities. Whether it's a job offer, a freelance project, or just a hello — my inbox is always open.",
       links: [
-        { label: 'Email', value: 'carlos.gonzalez@iest.edu.mx', href: 'mailto:carlos.gonzalez@iest.edu.mx', icon: 'email' },
+        { label: 'Email', value: 'carlos.gonzalez17@iest.edu.mx', href: 'mailto:carlos.gonzalez17@iest.edu.mx', icon: 'email' },
         { label: 'LinkedIn', value: 'linkedin.com/in/carlos-arturo-gonzalez-garza', href: 'https://www.linkedin.com/in/carlos-arturo-gonzalez-garza-022907332/', icon: 'linkedin' },
         { label: 'GitHub', value: 'github.com/CarlosGlez', href: 'https://github.com/CarlosGlez', icon: 'github' },
         { label: 'Phone', value: '+52 833 343 3666', href: 'tel:+528333433666', icon: 'phone' },
@@ -227,7 +227,7 @@ export const content = {
       subtitle:
         'Estoy buscando activamente oportunidades. Ya sea una oferta de trabajo, proyecto freelance o simplemente saludar — mi bandeja siempre está abierta.',
       links: [
-        { label: 'Correo', value: 'carlos.gonzalez@iest.edu.mx', href: 'mailto:carlos.gonzalez@iest.edu.mx', icon: 'email' },
+        { label: 'Correo', value: 'carlos.gonzalez17@iest.edu.mx', href: 'mailto:carlos.gonzalez17@iest.edu.mx', icon: 'email' },
         { label: 'LinkedIn', value: 'linkedin.com/in/carlos-arturo-gonzalez-garza', href: 'https://www.linkedin.com/in/carlos-arturo-gonzalez-garza-022907332/', icon: 'linkedin' },
         { label: 'GitHub', value: 'github.com/CarlosGlez', href: 'https://github.com/CarlosGlez', icon: 'github' },
         { label: 'Teléfono', value: '+52 833 343 3666', href: 'tel:+528333433666', icon: 'phone' },
